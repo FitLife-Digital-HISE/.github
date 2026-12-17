@@ -1,0 +1,20 @@
+# IDE
+.idea/
+.vscode/
+*.sln.DotSettings.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Midlertidige filer
+*.tmp
+*.bak
+*.swp
+*~
+
+# Secrets
+.env
+*.pem
+*.key
